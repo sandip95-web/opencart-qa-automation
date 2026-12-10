@@ -5,6 +5,8 @@ type userData = {
   lastName: string
   email: string
   password: string
+  agree?:string
+  newsletter?:string
 }
 
 export const validUserData: userData = {
