@@ -1,5 +1,6 @@
-import { expect, test } from '../../src/fixtures/register-fixture'
-import { validUserData } from '../../src/test-data/user-data'
+import { expect, test } from "../../fixtures/base-fixture"
+import { validUserData } from "../../test-data/register-data"
+
 
 test.describe('Opencart Registration Tests', () => {
   test.beforeEach(async ({ registerPage }) => {

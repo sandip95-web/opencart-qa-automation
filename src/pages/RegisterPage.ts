@@ -20,7 +20,9 @@ export class RegisterPage {
     this.subscribeToggle = page.locator('#input-newsletter')
     this.privacyPolicyToggle = page.locator('input[name="agree"]')
     this.continueButton = page.getByRole('button', { name: 'Continue' })
-    this.successMessage = page.getByRole('heading', { name: 'Your Account Has Been Created!' })
+    this.successMessage = page.getByRole('heading', {
+      name: 'Your Account Has Been Created!',
+    })
   }
 
   async navigateToRegisterPage() {
@@ -48,6 +50,7 @@ export class RegisterPage {
   async clickContinue() {
     await this.continueButton.click()
   }
+
 
   async registerUser(userDetails: {
     firstName: string

@@ -1,5 +1,6 @@
 import test, { expect } from '@playwright/test'
-import { validUserData } from '../../src/test-data/user-data'
+import { validUserData } from '../../../test-data/register-data'
+
 
 test.describe('Register API', () => {
   test('should register a user successfully with valid details', async ({
